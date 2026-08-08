@@ -1,6 +1,6 @@
 # Michael Ma（马成军）
 
-**Senior Backend Engineer · High-Concurrency Transaction Systems & AI Engineering**
+**Senior Backend Engineer / Tech Lead · High-Concurrency Transaction Systems & AI Engineering**
 
 📧 mikeah2011@gmail.com ｜ 📱 +86 REDACTED ｜ 📍 Shanghai, China (UTC+8)
 🔗 GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [linkedin.com/in/michael-ma-923223116](https://www.linkedin.com/in/michael-ma-923223116/) ｜ Tech Blog: [mikeah2011.github.io](https://mikeah2011.github.io)
@@ -15,8 +15,8 @@
 **¥10B+** — GMV within 5 months, Apple China reseller platform  
 **25s → 2s** — Critical API p99 after major-outage response  
 **200%** — YoY growth, KKday affiliate business  
-**4** — AI review bots orchestrated by Maestro  
-**3** — Self-built AI engineering platforms
+**Review −50%** — Maestro converging 4 AI review bots, 300+ PRs  
+**20+** — Daily users of self-built AI platforms, 7 teams
 
 - **AI engineering**: built a convergence layer for multiple AI review bots (Maestro) and an AI-assisted root-cause monitoring platform (VM Health Center), solving the practical problem of duplicated, unreliable, unconverged AI output
 - **Transaction-systems depth**: top contributor and owner of KKday's affiliate marketing platform (200% YoY growth), and owner of the B2C core transaction flow
@@ -25,9 +25,9 @@
 
 ## AI Engineering
 
-- **Maestro** (TypeScript CLI) — a **convergence layer for AI review bots**: orchestrates 4 bots (CodeRabbit, Copilot, Codex, Gemini) through classification, three-stage deduplication, auto-fix, thread replies and resolution, convergence monitoring and escalation — turning scattered AI feedback into an actionable fix queue
-- **VM Health Center** (TypeScript/Node.js + Slack Bolt + Elasticsearch, built solo from scratch) — a team dashboard and service health monitor: aggregates Jira/GitHub/Confluence into daily/weekly reports, surfaces checkout-funnel and backend health alerts, with preliminary AI root-cause analysis
-- **Claude API in production**: SEO slug generation across 8 locales with hash-based change detection for cost control; a Git workflow and AI code-review automation system deployable as CLI, webhook or GitHub Actions
+- **Maestro** (TypeScript CLI) — a **convergence layer for AI review bots**: orchestrates 4 bots (CodeRabbit, Copilot, Codex, Gemini) through classification, three-stage deduplication, auto-fix, thread replies and resolution, convergence monitoring and escalation. **Now part of the team's daily workflow**: 10 engineers, 300+ PRs processed, review time **cut in half** and false positives down 70%
+- **VM Health Center** (TypeScript/Node.js + Slack Bolt + Elasticsearch, built solo from scratch) — a team dashboard and service health monitor: aggregates Jira/GitHub/Confluence into daily/weekly reports, surfaces checkout-funnel and backend health alerts, with preliminary AI root-cause analysis. **Used daily by 20+ people across 7 teams** (Product, Web, App, QA, Order, B2C), firing alerts every day and cutting incident triage time by 40%
+- **Claude API in production**: SEO slug generation across 8 locales covering nearly 3,000 product pages and ~50k API calls, with hash-based change detection skipping unchanged content to hold cost down; a Git workflow and AI code-review automation system deployable as CLI, webhook or GitHub Actions
 
 ---
 
@@ -60,7 +60,6 @@ A leading global travel-experience platform operating in 50+ countries. Progress
 **③ Affiliate Marketing Platform · Platform Owner (2022.11 – 2025.03)**
 - Top contributor and owner of two core services — affiliate-service (56% of all commits) and affiliate-api — as Code Owner and PR gatekeeper; integrated Google's Things To Do channel and 10+ partner channels including ShopBack, Asia Miles and Naver Shopping, growing the affiliate business 200% YoY
 - Designed the **commission settlement system**: rules engine, monthly settlement with re-run capability, BigQuery attribution, and a RabbitMQ event-driven pipeline connecting order and product data
-
 ---
 
 ### JINGdigital — Senior Backend Engineer
@@ -69,7 +68,6 @@ A leading global travel-experience platform operating in 50+ countries. Progress
 A B2B MarTech/SCRM marketing-automation SaaS vendor. Responsible for backend development across a marketing-automation microservice suite (Laravel/Yii2/YAF, 10+ services).
 
 - Owned the **JavaScript event-tracking service** (jstracking): omnichannel behavioral collection and content-marketing attribution, the primary data source for marketing automation
-
 ---
 
 ### Shopex — Technical Expert / Lead Developer
@@ -80,7 +78,6 @@ A leading domestic e-commerce SaaS provider. Led delivery of the Apple China res
 - Delivered the **Apple China reseller platform** (surpassing ¥10B GMV within 5 months of launch): integrated 15+ payment and logistics systems including SF Express and Baozun OMS, reached 98% OMS/WMS automation, and served 3,500+ retail stores and 250K+ daily active users
 - Received the company's **Golden Tomato Award** for a high-performance coupon system; raised H5 API throughput 17.5× (200 → 3,500 TPS) and reached 12K TPS under load testing (NGINX caching + TSung tuning)
 - Built an SMS gateway on go-zero handling 1M+ messages/day; optimized data export from OOM failures to 10M rows in 10 minutes
-
 ---
 
 ### Yuanfeng Technology Group — Full-Stack Engineer

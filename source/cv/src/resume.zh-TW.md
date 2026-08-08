@@ -1,6 +1,6 @@
 # 馬成軍（Michael Ma）
 
-**資深後端工程師 · 13 年研發經驗 · 高並發交易系統 / AI 工程化**
+**資深後端工程師 / 技術負責人 · 13 年研發經驗 · 高並發交易系統 · AI 工程化**
 
 📧 mikeah2011@gmail.com ｜ 📱 +86 REDACTED ｜ 📍 上海
 🔗 GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 領英: [linkedin.com/in/michael-ma-923223116](https://www.linkedin.com/in/michael-ma-923223116/) ｜ 技術部落格: [mikeah2011.github.io](https://mikeah2011.github.io)
@@ -15,8 +15,8 @@
 **¥100 億** — Apple 中國經銷商平台上線 5 個月 GMV  
 **25s → 2s** — 大型促銷故障搶救後關鍵 API p99  
 **200%** — KKday 聯盟業務年增長  
-**4 個** — Maestro 編排收斂的 AI 審查機器人  
-**3 個** — 自研 AI 工程化平台（監控 / 審查編排 / 內容流水線）
+**Review −50%** — Maestro 收斂 4 個 AI 審查機器人，300+ PR  
+**20+ 人** — 自研 AI 平台跨 7 個團隊日常使用
 
 - **AI 工程化**：自研多 AI 審查機器人收斂層（Maestro）與 AI 根因分析監控平台（VM Health Center），解決多來源 AI 輸出重複、不可靠、無法收斂的工程問題
 - **交易系統縱深**：以首要貢獻者身分主導 KKday 聯盟行銷平台（業務年增長 200%），並負責 B2C 主幹線核心交易鏈路
@@ -26,9 +26,9 @@
 
 ## AI 工程化實踐
 
-- **Maestro**（TypeScript CLI）——**多 AI 審查機器人收斂層**：編排 CodeRabbit / Copilot / Codex / Gemini 4 個審查機器人，問題分類 → 三層去重 → 自動修復 → 回覆並解決討論串 → 收斂監控與人工升級判斷，將發散的 AI 意見收斂成可執行的修改佇列
-- **VM Health Center**（TypeScript / Node.js + Slack Bolt + Elasticsearch，從 0 到 1 獨立開發）——團隊作戰看板 + 服務健康監控：彙整 Jira / GitHub / Confluence 自動產生日報週報、訂購漏斗與後端服務健康告警、AI 初步根因分析
-- **Claude API 生產化落地**：8 語系 SEO slug 自動產生，以 hash 變更偵測控管呼叫成本；Git 工作流 + AI 程式碼審查自動化，支援 CLI / Webhook / GitHub Actions 多形態部署
+- **Maestro**（TypeScript CLI）——**多 AI 審查機器人收斂層**：編排 CodeRabbit / Copilot / Codex / Gemini 4 個機器人，經問題分類 → 三層去重 → 自動修復 → 回覆並解決討論串 → 收斂監控與人工升級判斷，將發散的 AI 意見收斂成可執行的修改佇列；**已成為團隊日常流程**：10 人使用、累計走過 300+ 個 PR，Code Review 耗時**減半**、誤報率下降 70%
+- **VM Health Center**（TypeScript / Node.js + Slack Bolt + Elasticsearch，從 0 到 1 獨立開發）——團隊作戰看板 + 服務健康監控：彙整 Jira / GitHub / Confluence 自動產生日報週報、訂購漏斗與後端服務健康告警、AI 初步根因分析；**跨 7 個團隊（Product / Web / App / QA / Order / B2C 等）20+ 人日常使用**，每日觸發告警，故障定位時間縮短 40%
+- **Claude API 生產化落地**：8 語系 SEO slug 自動產生，已涵蓋近 3000 個商品頁、累計約 5 萬次呼叫，以 hash 變更偵測跳過未變更內容持續控費；Git 工作流 + AI 程式碼審查自動化，支援 CLI / Webhook / GitHub Actions 多形態部署
 - **單一來源多產出內容流水線**（本履歷網站）：一份內容來源自動匯出三語 × 深淺色 × HTML / PDF / PPTX / Markdown 共 20+ 份產物；針對 Marp CLI 渲染不穩定（SVG 圖示隨機降級為字面文字）設計匯出後驗證與自動重試
 
 ---
@@ -64,7 +64,6 @@
 - 以首要貢獻者身分主導 affiliate-service（占 56% 提交）與 affiliate-api 兩大核心服務，擔任 Code Owner 與 PR 把關；串接 Google Things To Do 官方通路及 ShopBack、亞洲萬里通、Naver Shopping 等 10+ 異業通路，推動聯盟業務年增長 200%
 - 設計**分潤結算系統**：分潤規則引擎、月度結算與重跑能力、BigQuery 資料歸因；以 RabbitMQ 事件驅動打通訂單／商品資料流
 - 效能與可觀測性：多級快取與統一 Cache Key 管理、慢查詢治理、聯盟訂單監控與 Slack 圖文日報，API 延遲降低 65%（120ms → 35ms）
-
 ---
 
 ### 徑碩科技（JINGdigital） — 資深後端工程師
@@ -74,7 +73,6 @@ B2B MarTech/SCRM 行銷自動化 SaaS 廠商。負責行銷自動化微服務矩
 
 - 主責 **JS 埋點追蹤服務**（jstracking）：全通路行為蒐集與內容行銷歸因，行銷自動化核心資料來源
 - 主力參與 **JINGsocial 主系統**前後端分離改造（v2）與舊架構維護（合計 300+ 次提交），並橫向涵蓋 EDM、簡訊閘道、問卷、名單開發、企業微信等 8+ 微服務的迭代與穩定性
-
 ---
 
 ### 商派雲起軟體（Shopex） — 技術專家 / Lead Developer
@@ -85,7 +83,6 @@ B2B MarTech/SCRM 行銷自動化 SaaS 廠商。負責行銷自動化微服務矩
 - 交付 **Apple 中國經銷商平台**（上線 5 個月 GMV 超 ¥100 億）：串接順豐、寶尊 OMS 等 15+ 支付／物流系統，OMS/WMS 操作自動化率 98%，服務 3500+ 零售門市、25 萬+ DAU
 - 高效能優惠券系統獲公司**金番茄獎**；H5 介面吞吐量提升 17.5 倍（200 → 3500 TPS），壓測調校（NGINX 快取 + TSung）達 12K TPS
 - 以 go-zero 建構簡訊閘道服務（日發送量 100 萬+）；資料匯出從 OOM 失敗優化至 1000 萬列 / 10 分鐘
-
 ---
 
 ### 遠豐科技集團 — 全端開發工程師
