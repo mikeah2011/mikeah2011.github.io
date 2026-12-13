@@ -9,17 +9,17 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 
 ## Profile
 
-13 years of backend engineering on **high-concurrency transaction systems** and **distributed architecture**. Currently R&D Lead for the IT department at Hangzhou Shizan Technology; previously grew from affiliate-platform owner to B2C core transaction backend at 悠途OTA. Having run incident response on a major outage and maintained core transaction systems for years, I know what unreliable output costs in production — so extending into **AI engineering**, I built a convergence layer and cost controls first, not another generator.
+13 years of backend engineering on **high-concurrency transaction systems** and **distributed architecture**. Currently R&D Lead for the IT department at Hangzhou Shizan Technology; previously grew from affiliate-platform owner to B2C core transaction backend at Kuxiong Travel. Having run incident response on a major outage and maintained core transaction systems for years, I know what unreliable output costs in production — so extending into **AI engineering**, I built a convergence layer and cost controls first, not another generator.
 
 **13 yrs** — Backend engineering · OTA / e-commerce / MarTech  
 **¥10B+** — GMV within 5 months, Apple China reseller platform  
 **25s → 2s** — Critical API p99 after major-outage response  
-**200%** — YoY growth, 悠途OTA affiliate business  
+**200%** — YoY growth, Kuxiong Travel affiliate business  
 **False positives ~70%↓** — Maestro converging 4 AI review bots, 300+ PRs  
 **20+** — Daily users of self-built AI platforms, 7 teams
 
 - **AI engineering**: built a convergence layer for multiple AI review bots (Maestro, now open-sourced under MIT) and an AI-assisted root-cause monitoring platform (VM Health Center), solving the practical problem of duplicated, unreliable, unconverged AI output
-- **Transaction-systems depth**: top contributor and owner of 悠途OTA's affiliate marketing platform (200% YoY growth), and owner of the B2C core transaction flow
+- **Transaction-systems depth**: top contributor and owner of Kuxiong Travel's affiliate marketing platform (200% YoY growth), and owner of the B2C core transaction flow
 
 ---
 
@@ -46,7 +46,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 ## Experience
 
 ### Hangzhou Shizan Technology Co., Ltd. — Technical Expert / R&D Lead (IT Department)
-**2026.11 – Present ｜ Shanghai, China (UTC+8)**
+**2026.11 – Present ｜ Hangzhou, China (UTC+8)**
 
 A cross-border custom-merchandise and flexible-manufacturing company (HQ in Hangzhou, factory in Yiwu; Shopify DTC storefronts alongside B2B distribution). Responsible for the technical direction, delivery cadence and engineering governance of the IT department's R&D team.
 
@@ -62,7 +62,7 @@ A cross-border custom-merchandise and flexible-manufacturing company (HQ in Hang
 
 ---
 
-### 悠途OTA — Senior Backend Engineer
+### Kuxiong Travel Consulting Co., Ltd. — Senior Backend Engineer
 **2022.11 – 2026.08 ｜ Shanghai, China (UTC+8)**
 
 A leading global travel-experience platform operating in 50+ countries. Progressed from affiliate platform owner → B2C core backend → owner of the Pre-Purchase Conversion Task Force (in H2 2026, ~80% of my time, with the remaining 20% wrapping up and handing off the B2C core flow).
@@ -116,6 +116,6 @@ A leading domestic e-commerce and B2B MarTech/SCRM marketing-automation SaaS pro
 
 ## Honors
 
-- 悠途OTA Employee of the Year (2023, 2024 — two consecutive years)
+- Kuxiong Travel Employee of the Year (2023, 2024 — two consecutive years)
 - Shopex Golden Tomato Award (2020)
 - Yuanfeng Technology Star (2016)

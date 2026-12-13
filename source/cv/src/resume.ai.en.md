@@ -20,7 +20,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 
 - **AI engineering**: built a convergence layer for multiple AI review bots (Maestro, now open-sourced under MIT) and an AI-assisted root-cause monitoring platform (VM Health Center), solving the practical problem of duplicated, unreliable, unconverged AI output; Claude API in production across nearly 3,000 product pages
 - **Engineering fundamentals**: 13 years of high-concurrency backend work (PHP / Go / Node.js), maintaining core transaction flows and leading major incident response — which is why I'm more careful than most before putting AI output in front of production traffic
-- **Transaction-systems depth**: top contributor and owner of 悠途OTA's affiliate marketing platform (200% YoY growth), and owner of the B2C core transaction flow
+- **Transaction-systems depth**: top contributor and owner of Kuxiong Travel's affiliate marketing platform (200% YoY growth), and owner of the B2C core transaction flow
 
 ---
 
@@ -48,7 +48,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 ## Experience
 
 ### Hangzhou Shizan Technology Co., Ltd. — Technical Expert / R&D Lead (IT Department)
-**2026.11 – Present ｜ Shanghai, China (UTC+8)**
+**2026.11 – Present ｜ Hangzhou, China (UTC+8)**
 
 A cross-border custom-merchandise and flexible-manufacturing company (HQ in Hangzhou, factory in Yiwu; Shopify DTC storefronts alongside B2B distribution). Responsible for the technical direction, delivery cadence and engineering governance of the IT department's R&D team.
 
@@ -64,7 +64,7 @@ A cross-border custom-merchandise and flexible-manufacturing company (HQ in Hang
 
 ---
 
-### 悠途OTA — Senior Backend Engineer
+### Kuxiong Travel Consulting Co., Ltd. — Senior Backend Engineer
 **2022.11 – 2026.08 ｜ Shanghai, China (UTC+8)**
 
 A leading global travel-experience platform operating in 50+ countries. Over nearly four years: affiliate platform owner → B2C mainline core backend → in H2 2026 also owner of the Pre-Purchase Conversion Task Force. Maestro and VM Health Center were both self-initiated projects.
@@ -113,6 +113,6 @@ A leading global travel-experience platform operating in 50+ countries. Over nea
 
 ## Honors
 
-- 悠途OTA Employee of the Year (2023, 2024 — two consecutive years)
+- Kuxiong Travel Employee of the Year (2023, 2024 — two consecutive years)
 - Shopex Golden Tomato Award (2020)
 - Yuanfeng Technology Star (2016)
