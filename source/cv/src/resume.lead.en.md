@@ -47,11 +47,11 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 ## Experience
 
 ### Hangzhou Shizan Technology Co., Ltd. — Engineering Manager
-**2026.11 – Present ｜ Hangzhou, China (UTC+8)**
+**2026.10 – Present ｜ Hangzhou, China (UTC+8)**
 
 A cross-border custom-merchandise and flexible-manufacturing company (HQ in Hangzhou, factory in Yiwu; Shopify DTC storefronts alongside B2B distribution). Responsible for the technical direction, delivery cadence and engineering governance of the IT department's R&D team.
 
-**1) Platform-Collection Payments & Transaction Platform (2026.11 – Present)**
+**1) Platform-Collection Payments & Transaction Platform (2026.10 – Present)**
 - Led the go-live of platform-collection payments for marketplace storefronts: PayPal Hosted plus Oceanpayment (Google Pay / Apple Pay / credit card) with refunds back to the original payment method, coordinating four codebases (API / Admin / Business / storefront) in parallel. A single switch controls gray release, rollback and sandbox/live; terminal registration, migrations and a smoke-test checklist took the rollout live on schedule.
 
 **2) R&D Workflow & Production Stability**
