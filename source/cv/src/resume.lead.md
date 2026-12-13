@@ -2,7 +2,7 @@
 
 **工程经理 / 资深后端工程师 · 13 年研发经验 · 组织与交付 / 跨团队协调 / 业务增长**
 
-mikeah2011@gmail.com ｜ +86 REDACTED ｜ 上海
+mikeah2011@gmail.com ｜ 上海
 GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [linkedin.com/in/michael-ma-923223116](https://www.linkedin.com/in/michael-ma-923223116/) ｜ 技术博客: [mikeah2011.github.io](https://mikeah2011.github.io)
 
 ---

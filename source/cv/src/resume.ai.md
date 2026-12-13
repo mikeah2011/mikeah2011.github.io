@@ -2,7 +2,7 @@
 
 **AI 工程师 / 资深后端工程师 · Claude API 与 Agent 编排 · 13 年工程经验**
 
-mikeah2011@gmail.com ｜ +86 REDACTED ｜ 上海
+mikeah2011@gmail.com ｜ 上海
 GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [linkedin.com/in/michael-ma-923223116](https://www.linkedin.com/in/michael-ma-923223116/) ｜ 技术博客: [mikeah2011.github.io](https://mikeah2011.github.io)
 
 ---

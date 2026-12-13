@@ -2,7 +2,7 @@
 
 **Senior Backend Engineer · 13 Years of Experience · High-Concurrency Transaction Systems / Distributed Architecture**
 
-mikeah2011@gmail.com ｜ +86 REDACTED ｜ Shanghai, China (UTC+8)
+mikeah2011@gmail.com ｜ Shanghai, China (UTC+8)
 GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [linkedin.com/in/michael-ma-923223116](https://www.linkedin.com/in/michael-ma-923223116/) ｜ Tech Blog: [mikeah2011.github.io](https://mikeah2011.github.io)
 
 ---

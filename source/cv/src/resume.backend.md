@@ -2,7 +2,7 @@
 
 **资深后端工程师 · 13 年研发经验 · 高并发交易系统 / 分布式架构**
 
-mikeah2011@gmail.com ｜ +86 REDACTED ｜ 上海
+mikeah2011@gmail.com ｜ 上海
 GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [linkedin.com/in/michael-ma-923223116](https://www.linkedin.com/in/michael-ma-923223116/) ｜ 技术博客: [mikeah2011.github.io](https://mikeah2011.github.io)
 
 ---

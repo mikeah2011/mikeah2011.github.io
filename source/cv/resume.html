@@ -99,7 +99,6 @@
     height: 0;
   }
   .contact .c-email { order: 1; }
-  .contact .c-phone { order: 2; }
   .contact .c-github { order: 3; }
   html[lang="en"] .contact > .contact-break { order: 4; }
   .contact .c-loc { order: 5; }
@@ -409,9 +408,6 @@
       <a class="c-email" href="mailto:mikeah2011@gmail.com" style="--brand:#EA4335">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
         mikeah2011@gmail.com</a>
-      <span class="num c-phone">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.2"/><path d="M10.5 18.5h3"/></svg>
-        +86 REDACTED</span>
       <span class="c-loc">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10.5" r="2.6"/></svg>
         <span data-i18n="loc">上海</span></span>
@@ -599,7 +595,7 @@ var RESUME_MD_FILES = {
   'lead': langFiles('.lead'), 'ai': langFiles('.ai')
 };
 function pdfFiles(prefix) {
-  var revision = '?v=20261213-6';
+  var revision = '?v=20261213-7';
   return {
     'zh-CN': 'downloads/简历_马成军' + prefix + '.pdf' + revision,
     'zh-TW': 'downloads/简历_马成军' + prefix + '.zh-TW.pdf' + revision,
