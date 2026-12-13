@@ -67,7 +67,7 @@ style: |
 
 # Michael Ma <small>马成军</small>
 
-<div class="role">Senior Backend Engineer</div>
+<div class="role">Engineering Manager</div>
 <p class="sub">13 years of experience · High-concurrency transaction systems · AI engineering</p>
 
 <div class="contact">

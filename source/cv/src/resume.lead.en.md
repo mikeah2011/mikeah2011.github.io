@@ -1,6 +1,6 @@
 # Michael Ma（马成军）
 
-**R&D Lead / Senior Backend Engineer · Team Delivery / Cross-Team Alignment / Business Growth**
+**Engineering Manager / Senior Backend Engineer · Team Delivery / Cross-Team Alignment / Business Growth**
 
 mikeah2011@gmail.com ｜ +86 REDACTED ｜ Shanghai, China (UTC+8)
 GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [linkedin.com/in/michael-ma-923223116](https://www.linkedin.com/in/michael-ma-923223116/) ｜ Tech Blog: [mikeah2011.github.io](https://mikeah2011.github.io)
@@ -9,7 +9,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 
 ## Profile
 
-13 years of backend engineering, grown consistently along a "**Tech Lead** who can carry the technical depth" path: currently R&D Lead for the IT department at Hangzhou Shizan Technology, owning delivery, engineering governance and org planning; previously at Kuxiong Travel I went from affiliate-platform Code Owner to B2C core backend, and in H2 2026 led a 6-person cross-platform team against a CVR north-star metric; earlier at Shopex I led a 6–7 person team delivering the Apple platform's mini-program. I believe a good technical decision has to be explainable and verifiable.
+13 years of backend engineering, grown consistently along a "**Tech Lead** who can carry the technical depth" path: currently Engineering Manager of the IT department at Hangzhou Shizan Technology, owning delivery, engineering governance and org planning; previously at Kuxiong Travel I went from affiliate-platform Code Owner to B2C core backend, and in H2 2026 led a 6-person cross-platform team against a CVR north-star metric; earlier at Shopex I led a 6–7 person team delivering the Apple platform's mini-program. I believe a good technical decision has to be explainable and verifiable.
 
 **+50%** — CVR improvement (1.2% → 1.8%), 6-person cross-platform team  
 **200%** — YoY growth, Kuxiong Travel affiliate business  
@@ -18,7 +18,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 **25s → 2s** — Critical API p99 after leading incident response  
 **13 yrs** — Backend engineering · technical depth paired with team delivery
 
-- **Team delivery**: currently R&D Lead of the IT department at Hangzhou Shizan Technology, owning delivery, engineering governance and org planning; previously formed and led a 6-person cross-platform team (iOS / Android / Web / Backend), driving pre-purchase CVR up 50% against a single north-star metric; used standups, 1-on-1s, OKR alignment and a visual dashboard to make the team's output verifiable — while staying hands-on with code and architectural decisions
+- **Team delivery**: currently Engineering Manager of the IT department at Hangzhou Shizan Technology, owning delivery, engineering governance and org planning; previously formed and led a 6-person cross-platform team (iOS / Android / Web / Backend), driving pre-purchase CVR up 50% against a single north-star metric; used standups, 1-on-1s, OKR alignment and a visual dashboard to make the team's output verifiable — while staying hands-on with code and architectural decisions
 - **Cross-team technical decisions**: led the USJ re-architecture across four services (B2C/Order/MKT/Member), authoring 7 SA/SD documents and introducing an "entitlements inherit, conditions re-evaluate" principle that aligned all four teams in a single review; top contributor and owner of Kuxiong Travel's affiliate marketing platform (200% YoY growth) as Code Owner and PR gatekeeper; earlier at Shopex, owned the MarTech/SCRM marketing-automation microservice suite and its high-concurrency/stability work
 - **Reliability & engineering culture**: led incident response on a large-scale outage (critical API p99 25s+ → <2s, 5xx held below 0.01%); self-initiated AI collaboration platforms (Maestro, VM Health Center), with Maestro now open-sourced under MIT, turning AI tooling into everyday team productivity
 

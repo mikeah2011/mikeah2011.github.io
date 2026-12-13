@@ -1,6 +1,6 @@
 # Michael Ma（马成军）
 
-**R&D Lead / Senior Backend Engineer · High-Concurrency Transaction Systems & AI Engineering**
+**Engineering Manager / Senior Backend Engineer · High-Concurrency Transaction Systems & AI Engineering**
 
 mikeah2011@gmail.com ｜ +86 REDACTED ｜ Shanghai, China (UTC+8)
 GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [linkedin.com/in/michael-ma-923223116](https://www.linkedin.com/in/michael-ma-923223116/) ｜ Tech Blog: [mikeah2011.github.io](https://mikeah2011.github.io)
@@ -9,7 +9,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 
 ## Profile
 
-13 years of backend engineering on **high-concurrency transaction systems** and **distributed architecture**. Currently R&D Lead for the IT department at Hangzhou Shizan Technology; previously grew from affiliate-platform owner to B2C core transaction backend at Kuxiong Travel. Having run incident response on a major outage and maintained core transaction systems for years, I know what unreliable output costs in production — so extending into **AI engineering**, I built a convergence layer and cost controls first, not another generator.
+13 years of backend engineering on **high-concurrency transaction systems** and **distributed architecture**. Currently Engineering Manager of the IT department at Hangzhou Shizan Technology; previously grew from affiliate-platform owner to B2C core transaction backend at Kuxiong Travel. Having run incident response on a major outage and maintained core transaction systems for years, I know what unreliable output costs in production — so extending into **AI engineering**, I built a convergence layer and cost controls first, not another generator.
 
 **13 yrs** — Backend engineering · OTA / e-commerce / MarTech  
 **¥10B+** — GMV within 5 months, Apple China reseller platform  

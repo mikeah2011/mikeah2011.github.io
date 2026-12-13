@@ -56,7 +56,7 @@ css: unocss
 
 # 马成军 <small>Michael Ma</small>
 
-<div class="role">资深后端工程师</div>
+<div class="role">工程经理</div>
 <p class="sub">13 年研发经验 · 高并发交易系统 · AI 工程化</p>
 
 <div class="contact">
