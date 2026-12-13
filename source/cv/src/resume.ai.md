@@ -18,7 +18,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [link
 **¥100 亿** — Apple 平台 5 个月 GMV（工程背景佐证）  
 **25s → 2s** — 大促故障救火后关键 API p99
 
-- **AI 工程化**：自研多 AI 审查机器人收敛层（Maestro）与 AI 辅助根因分析监控平台（VM Health Center），解决多源 AI 输出重复、不可靠、无法收敛的工程问题；Claude API 生产化落地覆盖近 3000 个商品页
+- **AI 工程化**：自研多 AI 审查机器人收敛层（Maestro，已 MIT 开源）与 AI 辅助根因分析监控平台（VM Health Center），解决多源 AI 输出重复、不可靠、无法收敛的工程问题；Claude API 生产化落地覆盖近 3000 个商品页
 - **工程基本功**：13 年高并发后端经验（PHP / Go / Node.js），长期维护核心交易链路、主导大规模故障救火，这让我在把 AI 输出送上生产前，比多数人更清楚「不可靠」的代价
 - **交易系统纵深**：以第一贡献人身份主导悠途OTA联盟营销平台（业务年同比增长 200%），并负责 B2C 核心交易链路
 
@@ -26,7 +26,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [link
 
 ## AI 工程化实践
 
-- **Maestro**（TypeScript CLI）——**多 AI 审查机器人收敛层**：编排 CodeRabbit / Copilot / Codex / Gemini 4 个机器人，经问题分类 → 三层去重 → 自动修复 → 回复并解决讨论串 → 收敛监控与人工升级判断，把发散的 AI 意见收敛成可执行的修改队列；**已成为团队日常流程**：10 人使用、累计走过 300+ 个 PR；据团队自评，Code Review 耗时明显缩短、误报率下降约 70%
+- **Maestro**（TypeScript CLI）——**多 AI 审查机器人收敛层**：编排 CodeRabbit / Copilot / Codex / Gemini 4 个机器人，经问题分类 → 三层去重 → 自动修复 → 回复并解决讨论串 → 收敛监控与人工升级判断，把发散的 AI 意见收敛成可执行的修改队列；**已成为团队日常流程**：10 人使用、累计走过 300+ 个 PR；据团队自评，Code Review 耗时明显缩短、误报率下降约 70%；**2026.11 起以 MIT 协议开源**（[github.com/mikeah2011/maestro](https://github.com/mikeah2011/maestro)；npm @mikeah2011/maestro；含 78 页架构 / CLI / 部署 Wiki）
 - **VM Health Center**（TypeScript / Node.js + Slack Bolt + Elasticsearch，从 0 到 1 独立开发）——团队作战看板 + 服务健康监控：聚合 Jira / GitHub / Confluence 自动生成日报周报、订购漏斗与后端服务健康告警、AI 初步根因分析——规则匹配日志关键字筛出 1-2 条可疑链路，交由 LLM 辅助分析症结；**跨 7 个团队（Product / Web / App / QA / Order / B2C 等）20+ 人日常使用**，每日触发告警，故障定位时间缩短 40%
 - **Claude API 生产化落地**：8 语系 SEO slug 自动生成，已覆盖近 3000 个商品页、累计约 5 万次调用，以 hash 变更检测跳过未变更内容持续控费；Git 工作流 + AI 代码审查自动化，支持 CLI / Webhook / GitHub Actions 多形态部署
 - **单源多产出内容流水线**（本简历站）：一份内容源自动导出三语 × 深浅色 × HTML / PDF / PPTX / Markdown 共 20+ 份产物；四个投递版本以差异覆盖叠加在同一份基底上，任何事实修正只改一处即可同步全部产物，避免多版本内容漂移
@@ -40,12 +40,29 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [link
 | AI 工程 | Claude API / Copilot SDK 应用开发、多 AI Agent 编排与收敛、Prompt 设计与成本控制、AI 辅助研发流程建设 |
 | 语言与框架 | TypeScript / Node.js、PHP（8 年+）、Go（基础）、Python（可读）；Laravel / Hyperf、Vue |
 | 数据与中间件 | Elasticsearch、Google BigQuery、MySQL、PostgreSQL、Redis、RabbitMQ、Kafka |
-| 云原生与运维 | Docker、Kubernetes、AWS Lambda / GCP Cloud Run、GitHub Actions、Prometheus / Grafana / Kibana |
-| 架构与业务 | 微服务与 BFF 分层、事件驱动架构、Redis 熔断器；联盟分润结算、订单交易链路、动态定价 |
+| 云原生与运维 | Docker、Kubernetes、AWS Lambda / GCP Cloud Run、GitHub Actions、Prometheus / Grafana / Kibana；CI 门禁、MR 评审与发布治理 |
+| 架构与业务 | 微服务与 BFF 分层、事件驱动架构、Redis 熔断器；联盟分润结算、订单交易链路、动态定价；跨境支付（PayPal / 钱海 Ocean、托管收银台、原路退款） |
 
 ---
 
 ## 工作经历
+
+### 杭州世赞科技有限公司 — 技术专家 / 研发负责人（信息部）
+**2026.11 – 至今 ｜ 上海**
+
+跨境文创定制与柔性制造企业（杭州总部、义乌工厂；Shopify DTC 独立站与 B2B 分销并行）。负责信息部研发团队的技术方向、交付节奏与工程治理。
+
+**1) 平台代收与交易平台（2026.11 – 至今）**
+- 主导平台代收（公域店）收款上线：PayPal Hosted + 钱海 Ocean（Google Pay / Apple Pay / 信用卡）双通道与原路退款，API / Admin / Business / C 端四端同步改造；以单一开关控制灰度、回滚与沙箱切换，配套商户终端登记、数据库迁移与冒烟清单，支撑 USD 独立站订单
+
+**2) 研发流程与稳定性**
+- **企微 × 禅道**：主导工单/需求系统选型与自建集成，打通企微智能表格需求入口、群机器人通知与自研 SSO（企微静默 / 外部扫码 / 密码兜底三态），完成 899 项历史工作项迁移并 100% 核对，域名切换平滑过渡
+- **生产稳定性**：定位并止血一次生产 CPU 打满事故——ORM 最低价聚合（whereHas + 双层 MIN 子查询）叠加 PHP-FPM 高并发形成正反馈；通过移除关联过滤、收紧 worker 池与停用高频定时任务恢复，并推动冗余最低价与索引治理
+
+**3) 组织与工程治理**
+- 完成 19 个主项目、2 万+ 次提交的研发资产盘点，输出 90 天治理计划（CI 门禁、MR 评审底线、关键模块第二负责人与跨端轮岗）；牵头信息部组织、预算与招聘规划及绩效复盘
+
+---
 
 ### 悠途OTA — 资深后端工程师
 **2022.11 – 2026.08 ｜ 上海**
@@ -85,6 +102,9 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [link
 
 ## 开源与个人项目
 
+- **Maestro**（TypeScript CLI，MIT 开源）：多 AI 审查机器人收敛层，编排 CodeRabbit / Copilot / Codex / Gemini，覆盖分类 → 去重 → 修复 → 回帖 → 收敛监控全流程；已开源至 [github.com/mikeah2011/maestro](https://github.com/mikeah2011/maestro)，发布 npm 包 @mikeah2011/maestro，含 78 页 Wiki 文档
+- **aimeter**（Python，个人项目）：本地 AI 编程工具用量与成本计量——读取 Claude Code / Codex CLI / Hermes 既有日志，按调用去重、只存计数，按官方价目估算成本，解决多工具并存时的用量黑箱与预算失控问题
+- **Product Engineer 技术作品页**：以 Maestro 为例的公开技术说明，含多机器人收敛/去重的架构图与流程图，展示问题定位、方案取舍与 AI 开发实践（[mikeah2011.github.io/interview/product-engineer.html](https://mikeah2011.github.io/interview/product-engineer.html)）
 - **SwaggerNotes**（PHP/Laravel 扩展包，100% 独立开发）：已发布至 Packagist，累计下载 2.6k+
 - **knuckleswtf/scribe**（2.3k ⭐ Laravel API 文档生成器）：2 个 PR 已合并进主线，列名于官方贡献者
 - **技术博客**：1300+ 篇技术文章，覆盖 PHP / 架构 / 数据库 / AI 工程，至今仍在更新

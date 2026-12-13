@@ -61,6 +61,7 @@ MANUAL = {
     0x2EC5: 0x89C1,  # ⻅ → 见
     0x2ECB: 0x8F66,  # ⻋ → 车
     0x2ED4: 0x95E8,  # ⻔ → 门
+    0x2EDB: 0x98CE,  # ⻛ → 风（NFKC 不分解）
 }
 
 def is_radical(cp):

@@ -1,6 +1,6 @@
 # Michael Ma（马成军）
 
-**Tech Lead / Senior Backend Engineer · 13 Years of Experience · Team Delivery / Cross-Team Alignment / Business Growth**
+**R&D Lead / Senior Backend Engineer · Team Delivery / Cross-Team Alignment / Business Growth**
 
 mikeah2011@gmail.com ｜ +86 REDACTED ｜ Shanghai, China (UTC+8)
 GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [linkedin.com/in/michael-ma-923223116](https://www.linkedin.com/in/michael-ma-923223116/) ｜ Tech Blog: [mikeah2011.github.io](https://mikeah2011.github.io)
@@ -9,7 +9,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 
 ## Profile
 
-13 years of backend engineering, grown consistently along a "Tech Lead who can carry the technical depth" path: at 悠途OTA I went from affiliate-platform Code Owner to B2C core backend, and since 2026 H2 have led a 6-person cross-platform team against a CVR north-star metric; earlier at Shopex I led a 6–7 person team delivering the Apple platform's mini-program and worked across OTA / e-commerce / MarTech scenarios. I'm used to trading off business goals, engineering constraints and team dynamics — and I believe a good technical decision has to be explainable and verifiable, not just "because I think so."
+13 years of backend engineering, grown consistently along a "**Tech Lead** who can carry the technical depth" path: currently R&D Lead for the IT department at Hangzhou Shizan Technology, owning delivery, engineering governance and org planning; previously at 悠途OTA I went from affiliate-platform Code Owner to B2C core backend, and in H2 2026 led a 6-person cross-platform team against a CVR north-star metric; earlier at Shopex I led a 6–7 person team delivering the Apple platform's mini-program. I believe a good technical decision has to be explainable and verifiable.
 
 **+50%** — CVR improvement (1.2% → 1.8%), 6-person cross-platform team  
 **200%** — YoY growth, 悠途OTA affiliate business  
@@ -18,15 +18,15 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 **25s → 2s** — Critical API p99 after leading incident response  
 **13 yrs** — Backend engineering · technical depth paired with team delivery
 
-- **Team delivery**: formed and lead a 6-person cross-platform team (iOS / Android / Web / Backend), driving pre-purchase CVR up 50% against a single north-star metric; established standups, 1-on-1s and OKR alignment, and built a dashboard so the team's output is verifiable — while staying hands-on with code and architectural decisions
+- **Team delivery**: currently R&D Lead of the IT department at Hangzhou Shizan Technology, owning delivery, engineering governance and org planning; previously formed and led a 6-person cross-platform team (iOS / Android / Web / Backend), driving pre-purchase CVR up 50% against a single north-star metric; used standups, 1-on-1s, OKR alignment and a visual dashboard to make the team's output verifiable — while staying hands-on with code and architectural decisions
 - **Cross-team technical decisions**: led the USJ re-architecture across four services (B2C/Order/MKT/Member), authoring 7 SA/SD documents and introducing an "entitlements inherit, conditions re-evaluate" principle that aligned all four teams in a single review; top contributor and owner of 悠途OTA's affiliate marketing platform (200% YoY growth) as Code Owner and PR gatekeeper; earlier at Shopex, owned the MarTech/SCRM marketing-automation microservice suite and its high-concurrency/stability work
-- **Reliability & engineering culture**: led incident response on a large-scale outage (critical API p99 25s+ → <2s, 5xx held below 0.01%); self-initiated AI collaboration platforms (Maestro, VM Health Center) that turned AI tooling into everyday team productivity
+- **Reliability & engineering culture**: led incident response on a large-scale outage (critical API p99 25s+ → <2s, 5xx held below 0.01%); self-initiated AI collaboration platforms (Maestro, VM Health Center), with Maestro now open-sourced under MIT, turning AI tooling into everyday team productivity
 
 ---
 
 ## Team Effectiveness & AI Engineering
 
-- **Maestro** (convergence layer for AI review bots): after the team adopted multiple AI code-review tools, their output diverged and was hard to reconcile — I designed a unified convergence flow (classification → three-stage deduplication → auto-fix → thread replies and resolution → escalation to human review) and drove its adoption into the team's daily workflow; 10 engineers, 300+ PRs processed, with review time noticeably reduced per the team's own assessment
+- **Maestro** (convergence layer for AI review bots): after the team adopted multiple AI code-review tools, their output diverged and was hard to reconcile — I designed a unified convergence flow (classification → three-stage deduplication → auto-fix → thread replies and resolution → escalation to human review) and drove its adoption into the team's daily workflow; 10 engineers, 300+ PRs processed, with review time noticeably reduced per the team's own assessment; open-sourced under MIT in Nov 2026 ([github.com/mikeah2011/maestro](https://github.com/mikeah2011/maestro))
 - **VM Health Center** (team dashboard + service health monitor): built from scratch to solve cross-team information gaps and slow incident response; now a daily tool for 20+ people across 7 teams (Product / Web / App / QA / Order / B2C), cutting incident triage time by 40%, with preliminary AI root-cause analysis (rule-based log-keyword matching narrows down suspicious traces, then an LLM helps pinpoint the issue)
 - **AI in production**: drove the introduction of Claude API into daily engineering workflows (SEO slug generation across 8 locales, AI code-review automation), establishing cost controls such as hash-based change detection — validating the path from "experiment" to "something the team depends on daily"
 
@@ -36,15 +36,32 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 
 | Domain | Skill |
 |------|------|
-| Architecture & Domain | Microservices and BFF layering, RabbitMQ event-driven pipelines, Redis circuit breakers with two-tier kill switches, multi-tier caching and cache-key governance; commission settlement, order transaction flows, dynamic pricing |
+| Architecture & Domain | Microservices and BFF layering, RabbitMQ event-driven pipelines, Redis circuit breakers with two-tier kill switches, multi-tier caching and cache-key governance; commission settlement, order transaction flows, dynamic pricing; cross-border payments (PayPal / Oceanpayment, hosted checkout, refunds to the original payment method) |
 | Team Practices | Cross-functional alignment (multi-team / multi-service), OKRs with standups and 1-on-1s, decision documentation (SA/SD), outcome dashboards |
 | AI Engineering | Claude API / Copilot SDK application development, multi-agent orchestration and convergence, AI-assisted engineering process design |
 | Languages & Frameworks | PHP (8+ yrs), TypeScript / Node.js, Go (basic), Python (reading proficiency); Laravel / Hyperf, Vue |
-| Data & Cloud | MySQL, PostgreSQL, Redis, Elasticsearch, BigQuery, RabbitMQ, Kafka; Docker, Kubernetes, GitHub Actions |
+| Data & Cloud | MySQL, PostgreSQL, Redis, Elasticsearch, BigQuery, RabbitMQ, Kafka; Docker, Kubernetes, GitHub Actions; CI gates, MR review and release governance |
 
 ---
 
 ## Experience
+
+### Hangzhou Shizan Technology Co., Ltd. — Technical Expert / R&D Lead (IT Department)
+**2026.11 – Present ｜ Shanghai, China (UTC+8)**
+
+A cross-border custom-merchandise and flexible-manufacturing company (HQ in Hangzhou, factory in Yiwu; Shopify DTC storefronts alongside B2B distribution). Responsible for the technical direction, delivery cadence and engineering governance of the IT department's R&D team.
+
+**1) Platform-Collection Payments & Transaction Platform (2026.11 – Present)**
+- Led the go-live of platform-collection payments for marketplace storefronts: PayPal Hosted plus Oceanpayment (Google Pay / Apple Pay / credit card) with refunds back to the original payment method, coordinating four codebases (API / Admin / Business / storefront) in parallel. A single switch controls gray release, rollback and sandbox/live; terminal registration, migrations and a smoke-test checklist took the rollout live on schedule.
+
+**2) R&D Workflow & Production Stability**
+- **WeCom × ZenTao**: led the selection and self-hosted integration of the ticketing/requirements system, wiring a WeCom smart-sheet intake, group-robot notifications and a custom three-mode SSO (silent WeCom / external QR / password fallback); migrated and 100% reconciled 899 historical work items into one collaboration entry point.
+- **Production stability**: diagnosed and stopped a production CPU saturation incident — an ORM minimum-price aggregate (whereHas + nested MIN subqueries) feeding back with excessive PHP-FPM concurrency. Recovered by removing the relation filter, tightening the worker pool and disabling high-frequency scheduled jobs, then drove follow-up work on a denormalized min-price and indexing.
+
+**3) Organization & Engineering Governance**
+- Audited 19 primary projects and 20k+ commits, producing a 90-day governance plan (CI gates, MR review baseline, second owners for critical modules, cross-platform rotation); led org, budget and hiring planning for the IT department and established performance-review and talent-pipeline routines.
+
+---
 
 ### 悠途OTA — Senior Backend Engineer
 **2022.11 – 2026.08 ｜ Shanghai, China (UTC+8)**
@@ -87,6 +104,9 @@ A leading domestic e-commerce and B2B MarTech/SCRM marketing-automation SaaS pro
 
 ## Open Source & Personal Projects
 
+- **Maestro** (TypeScript CLI, MIT): a convergence layer for AI review bots — orchestrates CodeRabbit / Copilot / Codex / Gemini through classification → deduplication → fixes → thread replies → convergence monitoring; open-sourced at [github.com/mikeah2011/maestro](https://github.com/mikeah2011/maestro), published as npm @mikeah2011/maestro, with a 78-page wiki
+- **aimeter** (Python, personal project): local metering of AI coding-tool usage and list-price cost — reads the logs Claude Code / Codex CLI / Hermes already write, deduplicates per call, stores counts only, and estimates cost from official price lists; built to close the usage blind spot and budget risk of running several AI tools side by side
+- **Product Engineer technical write-up**: a public case study of Maestro (in Chinese) with architecture and flow diagrams for multi-bot convergence/deduplication, showing problem framing, trade-offs and AI-assisted development practice ([mikeah2011.github.io/interview/product-engineer.html](https://mikeah2011.github.io/interview/product-engineer.html))
 - **SwaggerNotes** (PHP/Laravel package, built solo): published on Packagist with 2.6k+ downloads
 - **knuckleswtf/scribe** (2.3k ⭐ Laravel API documentation generator): 2 pull requests merged upstream, listed among official contributors
 - **Technical blog**: 1,300+ articles covering PHP, architecture, databases and AI engineering — still actively updated

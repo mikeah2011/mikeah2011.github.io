@@ -30,13 +30,30 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 領英: [link
 |------|------|
 | 語言與框架 | PHP（8 年+）、TypeScript / Node.js、Go（基礎）、Python（可讀）；Laravel / Hyperf、Vue |
 | 資料與中介軟體 | MySQL、PostgreSQL、Redis、Elasticsearch、Google BigQuery、RabbitMQ、Kafka |
-| 雲原生與維運 | Docker、Kubernetes、AWS Lambda / GCP Cloud Run、GitHub Actions、Prometheus / Grafana / Kibana |
-| 架構與業務 | 微服務與 BFF 分層、RabbitMQ 事件驅動、Redis 熔斷器與雙層 Kill Switch、多級快取與 Cache Key 治理；聯盟分潤結算、訂單交易鏈路、動態定價 |
+| 雲原生與維運 | Docker、Kubernetes、AWS Lambda / GCP Cloud Run、GitHub Actions、Prometheus / Grafana / Kibana；CI 門禁、MR 評審與發佈治理 |
+| 架構與業務 | 微服務與 BFF 分層、RabbitMQ 事件驅動、Redis 熔斷器與雙層 Kill Switch、多級快取與 Cache Key 治理；聯盟分潤結算、訂單交易鏈路、動態定價；跨境支付（PayPal / 錢海 Ocean、託管收銀台、原路退款） |
 | AI 工程（延伸） | Claude API 生產化落地、多 AI Agent 編排與收斂 |
 
 ---
 
 ## 工作經歷
+
+### 杭州世贊科技有限公司 — 技術專家 / 研發負責人（資訊部）
+**2026.11 – 至今 ｜ 上海**
+
+跨境文創客製與柔性製造企業（杭州總部、義烏工廠；Shopify DTC 獨立站與 B2B 分銷並行）。負責資訊部研發團隊的技術方向、交付節奏與工程治理。
+
+**1) 平台代收與交易平台（2026.11 – 至今）**
+- 主導平台代收（公域店）收款上線：PayPal Hosted + 錢海 Ocean（Google Pay / Apple Pay / 信用卡）雙通道與原路退款，API / Admin / Business / C 端四端同步改造；以單一開關控制灰度、回滾與沙箱切換，配套商戶終端登記、資料庫遷移與冒煙清單，支撐 USD 獨立站訂單
+
+**2) 研發流程與穩定性**
+- **企微 × 禪道**：主導工單/需求系統選型與自建整合，打通企微智慧表格需求入口、群機器人通知與自研 SSO（企微靜默 / 外部掃碼 / 密碼兜底三態），完成 899 項歷史工作項遷移並 100% 核對，網域切換平滑過渡
+- **生產穩定性**：定位並止血一次生產 CPU 打滿事故——ORM 最低價聚合（whereHas + 雙層 MIN 子查詢）疊加 PHP-FPM 高並發形成正回饋；透過移除關聯過濾、收緊 worker 池與停用高頻定時任務恢復，並推動冗餘最低價與索引治理
+
+**3) 工程治理與交付**
+- 完成 19 個主專案、2 萬+ 次提交的研發資產盤點，輸出 CI 門禁、MR 評審底線與關鍵模組第二負責人計畫；推動治理項進入日常發佈流程，降低對單點人員的依賴
+
+---
 
 ### 悠途OTA — 資深後端工程師
 **2022.11 – 2026.08 ｜ 上海**
@@ -83,6 +100,9 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 領英: [link
 
 ## 開源與個人專案
 
+- **Maestro**（TypeScript CLI，MIT 開源）：多 AI 審查機器人收斂層，編排 CodeRabbit / Copilot / Codex / Gemini，涵蓋分類 → 去重 → 修復 → 回帖 → 收斂監控全流程；已開源至 [github.com/mikeah2011/maestro](https://github.com/mikeah2011/maestro)，發佈 npm 套件 @mikeah2011/maestro，含 78 頁 Wiki 文件
+- **aimeter**（Python，個人專案）：本地 AI 編程工具用量與成本計量——讀取 Claude Code / Codex CLI / Hermes 既有日誌，按呼叫去重、只存計數，按官方價目估算成本，解決多工具並存時的用量黑箱與預算失控問題
+- **Product Engineer 技術作品頁**：以 Maestro 為例的公開技術說明，含多機器人收斂/去重的架構圖與流程圖，展示問題定位、方案取捨與 AI 開發實務（[mikeah2011.github.io/interview/product-engineer.html](https://mikeah2011.github.io/interview/product-engineer.html)）
 - **SwaggerNotes**（PHP/Laravel 擴充套件，100% 獨立開發）：自動產生 Swagger 註解並輸出 OpenAPI 介面檔；已發布至 Packagist，累計下載 2.6k+
 - **knuckleswtf/scribe**（2.3k ⭐ Laravel API 文件產生器）：2 個 PR 已合併進主線，列名於官方貢獻者
 - **技術部落格**：1300+ 篇技術文章，涵蓋 PHP／架構／資料庫／AI 工程，至今仍在更新

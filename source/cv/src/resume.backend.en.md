@@ -30,13 +30,30 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 |------|------|
 | Languages & Frameworks | PHP (8+ yrs), TypeScript / Node.js, Go (basic), Python (reading proficiency); Laravel / Hyperf, Vue |
 | Data & Messaging | MySQL, PostgreSQL, Redis, Elasticsearch, Google BigQuery, RabbitMQ, Kafka |
-| Cloud & DevOps | Docker, Kubernetes, AWS Lambda / GCP Cloud Run, GitHub Actions, Prometheus / Grafana / Kibana |
-| Architecture & Domain | Microservices and BFF layering, RabbitMQ event-driven pipelines, Redis circuit breakers with two-tier kill switches, multi-tier caching and cache-key governance; commission settlement, order transaction flows, dynamic pricing |
+| Cloud & DevOps | Docker, Kubernetes, AWS Lambda / GCP Cloud Run, GitHub Actions, Prometheus / Grafana / Kibana; CI gates, MR review and release governance |
+| Architecture & Domain | Microservices and BFF layering, RabbitMQ event-driven pipelines, Redis circuit breakers with two-tier kill switches, multi-tier caching and cache-key governance; commission settlement, order transaction flows, dynamic pricing; cross-border payments (PayPal / Oceanpayment, hosted checkout, refunds to the original payment method) |
 | AI Engineering (adjacent) | Claude API in production, multi-agent orchestration and convergence |
 
 ---
 
 ## Experience
+
+### Hangzhou Shizan Technology Co., Ltd. — Technical Expert / R&D Lead (IT Department)
+**2026.11 – Present ｜ Shanghai, China (UTC+8)**
+
+A cross-border custom-merchandise and flexible-manufacturing company (HQ in Hangzhou, factory in Yiwu; Shopify DTC storefronts alongside B2B distribution). Responsible for the technical direction, delivery cadence and engineering governance of the IT department's R&D team.
+
+**1) Platform-Collection Payments & Transaction Platform (2026.11 – Present)**
+- Led the go-live of platform-collection payments for marketplace storefronts: PayPal Hosted plus Oceanpayment (Google Pay / Apple Pay / credit card) with refunds back to the original payment method, delivered across four codebases (API / Admin / Business / storefront). A single switch controls gray release, rollback and sandbox/live; terminal registration, database migrations and a smoke-test checklist completed the rollout for USD storefront orders.
+
+**2) R&D Workflow & Production Stability**
+- **WeCom × ZenTao**: led the selection and self-hosted integration of the ticketing/requirements system, wiring a WeCom smart-sheet intake, group-robot notifications and a custom three-mode SSO (silent WeCom / external QR / password fallback); migrated and 100% reconciled 899 historical work items, with a smooth domain cutover.
+- **Production stability**: diagnosed and stopped a production CPU saturation incident — an ORM minimum-price aggregate (whereHas + nested MIN subqueries) feeding back with excessive PHP-FPM concurrency. Recovered by removing the relation filter, tightening the worker pool and disabling high-frequency scheduled jobs, then drove follow-up work on a denormalized min-price and indexing.
+
+**3) Engineering Governance & Delivery**
+- Audited 19 primary projects and 20k+ commits, producing CI gates, an MR review baseline and second-owner plans for critical modules; moved the governance items into the day-to-day release process to reduce single-person dependencies.
+
+---
 
 ### 悠途OTA — Senior Backend Engineer
 **2022.11 – 2026.08 ｜ Shanghai, China (UTC+8)**
@@ -83,6 +100,9 @@ An e-commerce SaaS provider. Full-stack ownership of a multi-merchant commerce p
 
 ## Open Source & Personal Projects
 
+- **Maestro** (TypeScript CLI, MIT): a convergence layer for AI review bots — orchestrates CodeRabbit / Copilot / Codex / Gemini through classification → deduplication → fixes → thread replies → convergence monitoring; open-sourced at [github.com/mikeah2011/maestro](https://github.com/mikeah2011/maestro), published as npm @mikeah2011/maestro, with a 78-page wiki
+- **aimeter** (Python, personal project): local metering of AI coding-tool usage and list-price cost — reads the logs Claude Code / Codex CLI / Hermes already write, deduplicates per call, stores counts only, and estimates cost from official price lists; built to close the usage blind spot and budget risk of running several AI tools side by side
+- **Product Engineer technical write-up**: a public case study of Maestro (in Chinese) with architecture and flow diagrams for multi-bot convergence/deduplication, showing problem framing, trade-offs and AI-assisted development practice ([mikeah2011.github.io/interview/product-engineer.html](https://mikeah2011.github.io/interview/product-engineer.html))
 - **SwaggerNotes** (PHP/Laravel package, built solo): generates Swagger annotations and OpenAPI specification files; published on Packagist with 2.6k+ downloads
 - **knuckleswtf/scribe** (2.3k ⭐ Laravel API documentation generator): 2 pull requests merged upstream, listed among official contributors
 - **Technical blog**: 1,300+ articles covering PHP, architecture, databases and AI engineering — still actively updated

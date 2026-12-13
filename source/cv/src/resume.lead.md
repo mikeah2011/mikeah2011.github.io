@@ -1,6 +1,6 @@
 # 马成军（Michael Ma）
 
-**技术负责人 / 资深后端工程师 · 13 年研发经验 · 带队交付 / 跨团队协调 / 业务增长**
+**研发负责人 / 资深后端工程师 · 13 年研发经验 · 组织与交付 / 跨团队协调 / 业务增长**
 
 mikeah2011@gmail.com ｜ +86 REDACTED ｜ 上海
 GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [linkedin.com/in/michael-ma-923223116](https://www.linkedin.com/in/michael-ma-923223116/) ｜ 技术博客: [mikeah2011.github.io](https://mikeah2011.github.io)
@@ -9,7 +9,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [link
 
 ## 个人简介
 
-13 年后端研发经验，一直以「能扛住技术深度的技术负责人」定位成长：在悠途OTA从联盟平台 Code Owner 做到 B2C 核心后端，2026 H2 起以负责人身份带 6 人跨端小组冲 CVR 北极星指标；更早在 Shopex 也带过 6–7 人小组交付 Apple 平台小程序端，长期覆盖 OTA / 电商 / MarTech 场景。习惯在业务目标、工程约束与团队协作之间做取舍，深信好的技术决策要能被讲清楚、被验证，而不是只靠一句「我觉得」。
+13 年后端研发经验，一直以「能扛住技术深度的**技术负责人**」定位成长：现任杭州世赞科技信息部研发负责人，统筹研发交付、工程治理与组织规划；此前在悠途OTA从联盟平台 Code Owner 做到 B2C 核心后端，2026 H2 起以负责人身份带 6 人跨端小组冲 CVR 北极星指标；更早在 Shopex 也带过 6–7 人小组交付 Apple 平台小程序端。习惯在业务目标、工程约束与团队协作之间做取舍，深信好的技术决策要能被讲清楚、被验证。
 
 **+50%** — CVR 转化率提升（1.2% → 1.8%），6 人跨端小组  
 **200%** — 悠途OTA联盟业务年同比增长  
@@ -18,15 +18,15 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [link
 **25s → 2s** — 主导故障应急响应后关键 API p99  
 **13 年** — 后端研发 · 技术深度与带队交付兼备
 
-- **带队交付**：组建并带领 6 人跨端小组（iOS / Android / Web / BE），以单一北极星指标驱动售前 CVR 提升 50%；建立站会、1on1、OKR 对齐机制，并搭建可视化看板让团队产出可被检验——同时保持写代码、做架构决策的一线手感
+- **带队交付**：现任杭州世赞科技信息部研发负责人，统筹研发交付、工程治理与组织规划；此前组建并带领 6 人跨端小组（iOS / Android / Web / BE），以单一北极星指标驱动售前 CVR 提升 50%；以站会、1on1、OKR 对齐与可视化看板让团队产出可被检验，同时保持写代码、做架构决策的一线手感
 - **跨团队技术决策**：主导 USJ 跨 B2C/Order/MKT/Member 四大服务改造，主笔 7 份 SA/SD，提出「权益继承、条件重审」原则一次性对齐四方团队；以第一贡献人身份主导悠途OTA联盟营销平台（年同比增长 200%），担任 Code Owner 与 PR 把关人；更早在 Shopex 负责 MarTech/SCRM 行销自动化微服务矩阵，打过高并发与稳定性底盘
-- **稳定性与工程文化**：主导大规模故障应急响应（关键 API p99 25s+ → <2s，5xx 稳定 <0.01%）；自驱建设 AI 协作平台（Maestro、VM Health Center），把 AI 工具能力转化为团队日常生产力
+- **稳定性与工程文化**：主导大规模故障应急响应（关键 API p99 25s+ → <2s，5xx 稳定 <0.01%）；自驱建设 AI 协作平台（Maestro、VM Health Center），其中 Maestro 已以 MIT 开源，把 AI 工具能力转化为团队日常生产力
 
 ---
 
 ## 团队效能与 AI 工程化
 
-- **Maestro**（多 AI 审查机器人收敛层）：团队引入多个 AI Code Review 工具后意见发散、难以收敛，主导设计统一收敛流程（分类 → 三层去重 → 自动修复 → 回复并解决讨论串 → 人工升级判断），推动其成为团队日常工作流；10 人使用、累计走过 300+ 个 PR，据团队自评 Code Review 耗时明显缩短
+- **Maestro**（多 AI 审查机器人收敛层）：团队引入多个 AI Code Review 工具后意见发散、难以收敛，主导设计统一收敛流程（分类 → 三层去重 → 自动修复 → 回复并解决讨论串 → 人工升级判断），推动其成为团队日常工作流；10 人使用、累计走过 300+ 个 PR，据团队自评 Code Review 耗时明显缩短；2026.11 起以 MIT 开源（[github.com/mikeah2011/maestro](https://github.com/mikeah2011/maestro)）
 - **VM Health Center**（团队作战看板 + 服务健康监控）：从 0 到 1 建设跨团队协作看板，解决多团队信息不同步、故障响应慢的问题；推动其成为 7 个团队（Product / Web / App / QA / Order / B2C 等）20+ 人的日常工具，故障定位时间缩短 40%，AI 初步根因分析辅助排查（规则匹配日志关键字筛出可疑链路，交由 LLM 辅助分析）
 - **AI 生产化落地**：主导将 Claude API 引入日常研发流程（8 语系 SEO slug 自动生成、AI 代码审查自动化），建立 hash 变更检测等成本控制机制，验证 AI 工具从「试验」到「团队日常依赖」的落地路径
 
@@ -36,15 +36,32 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [link
 
 | 领域 | 技能 |
 |------|------|
-| 架构与业务 | 微服务与 BFF 分层、RabbitMQ 事件驱动、Redis 熔断器与双层 Kill Switch、多级缓存与 Cache Key 治理；联盟分润结算、订单交易链路、动态定价 |
+| 架构与业务 | 微服务与 BFF 分层、RabbitMQ 事件驱动、Redis 熔断器与双层 Kill Switch、多级缓存与 Cache Key 治理；联盟分润结算、订单交易链路、动态定价；跨境支付（PayPal / 钱海 Ocean、托管收银台、原路退款） |
 | 团队协作机制 | 跨职能对齐（多团队/多服务）、OKR 与站会/1on1 机制、决策文档化（SA/SD）、效果可视化看板 |
 | AI 工程 | Claude API / Copilot SDK 应用开发、多 AI Agent 编排与收敛、AI 辅助研发流程建设 |
 | 语言与框架 | PHP（8 年+）、TypeScript / Node.js、Go（基础）、Python（可读）；Laravel / Hyperf、Vue |
-| 数据与云原生 | MySQL、PostgreSQL、Redis、Elasticsearch、BigQuery、RabbitMQ、Kafka；Docker、Kubernetes、GitHub Actions |
+| 数据与云原生 | MySQL、PostgreSQL、Redis、Elasticsearch、BigQuery、RabbitMQ、Kafka；Docker、Kubernetes、GitHub Actions；CI 门禁、MR 评审与发布治理 |
 
 ---
 
 ## 工作经历
+
+### 杭州世赞科技有限公司 — 技术专家 / 研发负责人（信息部）
+**2026.11 – 至今 ｜ 上海**
+
+跨境文创定制与柔性制造企业（杭州总部、义乌工厂；Shopify DTC 独立站与 B2B 分销并行）。负责信息部研发团队的技术方向、交付节奏与工程治理。
+
+**1) 平台代收与交易平台（2026.11 – 至今）**
+- 主导平台代收（公域店）收款上线：PayPal Hosted + 钱海 Ocean（Google Pay / Apple Pay / 信用卡）双通道与原路退款，协调 API / Admin / Business / C 端四端同步交付；以单一开关控制灰度、回滚与沙箱切换，配套终端登记、迁移与冒烟清单，按期完成上线
+
+**2) 研发流程与稳定性**
+- **企微 × 禅道**：主导工单/需求系统选型与自建集成，打通企微智能表格需求入口、群机器人通知与自研 SSO（企微静默 / 外部扫码 / 密码兜底三态），完成 899 项历史工作项迁移并 100% 核对，统一研发协作入口
+- **生产稳定性**：定位并止血一次生产 CPU 打满事故——ORM 最低价聚合（whereHas + 双层 MIN 子查询）叠加 PHP-FPM 高并发形成正反馈；通过移除关联过滤、收紧 worker 池与停用高频定时任务恢复，并推动冗余最低价与索引治理
+
+**3) 组织与工程治理**
+- 完成 19 个主项目、2 万+ 次提交的研发资产盘点，输出 90 天治理计划（CI 门禁、MR 评审底线、关键模块第二负责人与跨端轮岗）；牵头信息部组织、预算与招聘规划，建立绩效复盘与梯队培养机制
+
+---
 
 ### 悠途OTA — 资深后端工程师
 **2022.11 – 2026.08 ｜ 上海**
@@ -87,6 +104,9 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 领英: [link
 
 ## 开源与个人项目
 
+- **Maestro**（TypeScript CLI，MIT 开源）：多 AI 审查机器人收敛层，编排 CodeRabbit / Copilot / Codex / Gemini，覆盖分类 → 去重 → 修复 → 回帖 → 收敛监控全流程；已开源至 [github.com/mikeah2011/maestro](https://github.com/mikeah2011/maestro)，发布 npm 包 @mikeah2011/maestro，含 78 页 Wiki 文档
+- **aimeter**（Python，个人项目）：本地 AI 编程工具用量与成本计量——读取 Claude Code / Codex CLI / Hermes 既有日志，按调用去重、只存计数，按官方价目估算成本，解决多工具并存时的用量黑箱与预算失控问题
+- **Product Engineer 技术作品页**：以 Maestro 为例的公开技术说明，含多机器人收敛/去重的架构图与流程图，展示问题定位、方案取舍与 AI 开发实践（[mikeah2011.github.io/interview/product-engineer.html](https://mikeah2011.github.io/interview/product-engineer.html)）
 - **SwaggerNotes**（PHP/Laravel 扩展包，100% 独立开发）：已发布至 Packagist，累计下载 2.6k+
 - **knuckleswtf/scribe**（2.3k ⭐ Laravel API 文档生成器）：2 个 PR 已合并进主线，列名于官方贡献者
 - **技术博客**：1300+ 篇技术文章，覆盖 PHP / 架构 / 数据库 / AI 工程，至今仍在更新
