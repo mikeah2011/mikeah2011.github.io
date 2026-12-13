@@ -77,11 +77,11 @@ class: text-left
 
 <ul class="tiles">
   <li class="tile"><div class="v">13 yrs</div><div class="k">Backend engineering (OTA / e-commerce / MarTech)</div></li>
-  <li class="tile"><div class="v">3000+</div><div class="k">Commits to Kuxiong Travel’s core repositories (top contributor on both)</div></li>
-  <li class="tile"><div class="v">10+</div><div class="k">Global affiliate channels integrated (Google / Naver…)</div></li>
+  <li class="tile"><div class="v">¥10B+</div><div class="k">GMV in 5 months, Apple China reseller</div></li>
   <li class="tile"><div class="v">25s → 2s</div><div class="k">Critical API p99 after incident response</div></li>
-  <li class="tile"><div class="v">+50%</div><div class="k">Conversion-rate target (as task-force lead)</div></li>
-  <li class="tile"><div class="v">2×</div><div class="k">Kuxiong Travel Employee of the Year (2023, 2024)</div></li>
+  <li class="tile"><div class="v">~70%↓</div><div class="k">AI review false positives, Maestro (300+ PRs)</div></li>
+  <li class="tile"><div class="v">10+</div><div class="k">Global affiliate channels integrated (Google / Naver…)</div></li>
+  <li class="tile"><div class="v">3000+</div><div class="k">Commits to Kuxiong Travel’s core repositories (top contributor on both)</div></li>
 </ul>
 
 ---

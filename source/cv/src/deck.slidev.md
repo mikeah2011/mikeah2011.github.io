@@ -77,11 +77,11 @@ class: text-left
 
 <ul class="tiles">
   <li class="tile"><div class="v">13 年</div><div class="k">后端研发经验（OTA / 电商 / MarTech）</div></li>
-  <li class="tile"><div class="v">3000+</div><div class="k">酷熊旅游核心仓库提交（两仓第一贡献人）</div></li>
-  <li class="tile"><div class="v">10+</div><div class="k">全球联盟渠道串接（Google / Naver…）</div></li>
+  <li class="tile"><div class="v">¥100 亿</div><div class="k">Apple 中国经销商平台 GMV（5 个月）</div></li>
   <li class="tile"><div class="v">25s → 2s</div><div class="k">故障救火后关键 API p99</div></li>
-  <li class="tile"><div class="v">+50%</div><div class="k">CVR 提升目标（专项组负责人）</div></li>
-  <li class="tile"><div class="v">2 届</div><div class="k">酷熊旅游年度优秀员工（2023、2024）</div></li>
+  <li class="tile"><div class="v">~70%↓</div><div class="k">Maestro AI 审查误报（300+ PR）</div></li>
+  <li class="tile"><div class="v">10+</div><div class="k">全球联盟渠道串接（Google / Naver…）</div></li>
+  <li class="tile"><div class="v">3000+</div><div class="k">酷熊旅游核心仓库提交（两仓第一贡献人）</div></li>
 </ul>
 
 ---

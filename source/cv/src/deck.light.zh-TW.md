@@ -85,11 +85,11 @@ style: |
 
 <ul class="tiles">
       <li class="tile"><div class="v">13 年</div><div class="k">後端研發經驗（OTA / 電商 / MarTech）</div></li>
-      <li class="tile"><div class="v">3000+</div><div class="k">酷熊旅遊核心儲存庫提交（兩庫首要貢獻者）</div></li>
-      <li class="tile"><div class="v">10+</div><div class="k">全球聯盟通路串接（Google / Naver…）</div></li>
+      <li class="tile"><div class="v">¥100 億</div><div class="k">Apple 中國經銷商平台 GMV（5 個月）</div></li>
       <li class="tile"><div class="v">25s → 2s</div><div class="k">故障搶救後關鍵 API p99</div></li>
-      <li class="tile"><div class="v">+50%</div><div class="k">CVR 提升目標（專案組負責人）</div></li>
-      <li class="tile"><div class="v">2 屆</div><div class="k">酷熊旅遊年度優秀員工（2023、2024）</div></li>
+      <li class="tile"><div class="v">~70%↓</div><div class="k">Maestro AI 審查誤報（300+ PR）</div></li>
+      <li class="tile"><div class="v">10+</div><div class="k">全球聯盟通路串接（Google / Naver…）</div></li>
+      <li class="tile"><div class="v">3000+</div><div class="k">酷熊旅遊核心儲存庫提交（兩庫首要貢獻者）</div></li>
     </ul>
 
 ---
