@@ -46,7 +46,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 領英: [link
 
 ## 工作經歷
 
-### 杭州世贊科技有限公司 — 技術專家 / 研發負責人（資訊技術部）
+### 杭州世贊科技有限公司 — 工程經理
 **2026.11 – 至今 ｜ 杭州**
 
 跨境文創客製與柔性製造企業（杭州總部、義烏工廠；Shopify DTC 獨立站與 B2B 分銷並行）。負責資訊技術部研發團隊的技術方向、交付節奏與工程治理。
@@ -83,7 +83,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ 領英: [link
 
 ---
 
-### 商派雲起軟體（Shopex） — 技術專家 / Lead Developer
+### 商派雲起軟體（Shopex） — 技術專家
 **2017.12 – 2022.10 ｜ 上海**
 
 國內頭部電商與 B2B MarTech/SCRM 行銷自動化 SaaS 服務商。負責行銷自動化微服務矩陣的後端研發（Laravel/Yii2/YAF，10+ 服務），並主導高並發效能優化與系統穩定性保障。

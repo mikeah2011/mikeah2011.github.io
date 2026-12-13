@@ -95,7 +95,7 @@ class: text-left
 
 <ul class="timeline">
   <li><span class="t">2013 – 2017</span><span><span class="co">Yuanfeng Technology Group · Full-Stack</span><span class="what">Multi-merchant SaaS e-commerce (10,000+ merchants) · IM system (2M+ daily messages)</span></span></li>
-  <li><span class="t">2017 – 2022</span><span><span class="co">Shopex · Lead Developer</span><span class="what">Apple China reseller platform (¥10B GMV in 5 months) · Golden Tomato Award</span></span></li>
+  <li><span class="t">2017 – 2022</span><span><span class="co">Shopex · Technical Expert</span><span class="what">Apple China reseller platform (¥10B GMV in 5 months) · Golden Tomato Award</span></span></li>
   <li class="now"><span class="t">2022 – 2026</span><span><span class="co">Kuxiong Travel · Senior Backend Engineer</span><span class="what">Affiliate platform owner → B2C transaction flow → Conversion task-force lead</span></span></li>
 </ul>
 

@@ -38,7 +38,7 @@ GitHub: [github.com/mikeah2011](https://github.com/mikeah2011) ｜ LinkedIn: [li
 
 ## Experience
 
-### Hangzhou Shizan Technology Co., Ltd. — Technical Expert / R&D Lead (IT Department)
+### Hangzhou Shizan Technology Co., Ltd. — Engineering Manager
 **2026.11 – Present ｜ Hangzhou, China (UTC+8)**
 
 A cross-border custom-merchandise and flexible-manufacturing company (HQ in Hangzhou, factory in Yiwu; Shopify DTC storefronts alongside B2B distribution). Responsible for the technical direction, delivery cadence and engineering governance of the IT department's R&D team.
