@@ -67,23 +67,23 @@ const fs = require('fs');
 const LANGS = {
   'zh-CN': {
     htmlLang: 'zh-CN', ogLocale: 'zh_CN', site: '马成军 Michael Ma',
-    title: '马成军 Michael Ma · 资深后端工程师',
-    desc: '13 年研发经验 · 高并发交易系统 · 分布式架构 · AI 工程化',
-    alt: '马成军 Michael Ma · 资深后端工程师 · 13 年研发经验',
+    title: '马成军 Michael Ma · AI 工程师 / 资深后端工程师',
+    desc: 'AI 工程师 / 资深后端工程师 · 13 年工程经验 · Claude API 与 Agent 编排 · 高并发交易系统',
+    alt: '马成军 Michael Ma · AI 工程师 / 资深后端工程师 · 13 年工程经验',
     redirecting: '正在前往简历…', fallback: '如果没有自动跳转，请点这里'
   },
   'zh-TW': {
     htmlLang: 'zh-TW', ogLocale: 'zh_TW', site: '馬成軍 Michael Ma',
-    title: '馬成軍 Michael Ma · 資深後端工程師',
-    desc: '13 年研發經驗 · 高並發交易系統 · 分散式架構 · AI 工程化',
-    alt: '馬成軍 Michael Ma · 資深後端工程師 · 13 年研發經驗',
+    title: '馬成軍 Michael Ma · AI 工程師 / 資深後端工程師',
+    desc: 'AI 工程師 / 資深後端工程師 · 13 年工程經驗 · Claude API 與 Agent 編排 · 高並發交易系統',
+    alt: '馬成軍 Michael Ma · AI 工程師 / 資深後端工程師 · 13 年工程經驗',
     redirecting: '正在前往履歷…', fallback: '如果沒有自動跳轉，請點這裡'
   },
   'en': {
     htmlLang: 'en', ogLocale: 'en_US', site: 'Michael Ma',
-    title: 'Michael Ma · Senior Backend Engineer',
-    desc: '13 years of experience · High-concurrency transaction systems · Distributed architecture · AI engineering',
-    alt: 'Michael Ma · Senior Backend Engineer · 13 Years of Experience',
+    title: 'Michael Ma · AI Engineer / Senior Backend Engineer',
+    desc: 'AI Engineer / Senior Backend Engineer · 13 years of engineering · Claude API & agent orchestration · High-concurrency transaction systems',
+    alt: 'Michael Ma · AI Engineer / Senior Backend Engineer · 13 Years of Engineering',
     redirecting: 'Taking you to the résumé…', fallback: 'Not redirected? Continue here'
   }
 };
